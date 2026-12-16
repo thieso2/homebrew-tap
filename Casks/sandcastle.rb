@@ -2,25 +2,25 @@
 cask "sandcastle" do
   binary "sandcastle", target: "sc"
 
-  version "0.45.0"
+  version "0.46.0"
 
   on_macos do
     on_arm do
-      sha256 "d9f31e6dd08f95f124c9291849c27224198968b19202a5332b9c0bcd1b332cbe"
+      sha256 "fbd231ef66bab92dc25bab2986872f46ded6dcf26349651de0c46ce8762cec7a"
       url "https://github.com/moyn-dev/sandcastle-incus/releases/download/v#{version}/sandcastle-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "d422a3fb513e39338a01c278ea6c54073e4eb5fdd436d81cbd5155552eafcc13"
+      sha256 "df7afa018a06d9dfe7da83335cbee166bc0f69d2d465828b899753f94fc5f589"
       url "https://github.com/moyn-dev/sandcastle-incus/releases/download/v#{version}/sandcastle-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "c4023426552121f4f44949b546708ad1d833b6586fdc1c37906cc6ab9ff05154"
+      sha256 "bab6e92dd8d828c9b1c135c966514950420901117c167fa9e1c4107f903a936b"
       url "https://github.com/moyn-dev/sandcastle-incus/releases/download/v#{version}/sandcastle-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "968394e8f948c186bc517e49c1b57ce131b155f960262fd05f784c3782834a7f"
+      sha256 "dc3bf14c6bacbc2f563fac2a394b31c7feecbde4a6c7e56226b24d10f3bd9443"
       url "https://github.com/moyn-dev/sandcastle-incus/releases/download/v#{version}/sandcastle-linux-amd64.tar.gz"
     end
   end
